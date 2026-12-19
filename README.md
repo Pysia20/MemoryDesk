@@ -1,10 +1,11 @@
 <div align="center">
 
-# Greeting Bot
+# Grug Desk
 
 <img src="Github/preview.png" alt="aga gif" width="500">
 
-### I call it a simple website with random Grug related things, rhyms with Grug
+## I call it a simple website with random Grug related things, rhyms with Grug
+### Made for HackClub advent following their tutorial
 [Live Page](https://pysia20.github.io/MemoryDesk/)
 
 </div>
@@ -13,10 +14,11 @@
 
 ## Features
 - Grug
-- Egg
+- Eggs
 - Desk with drawers
+- More things that rhyme with Grug
 
-## How It was made
+## How it was made
 ### I used:
 - WebStorm for coding (and this README)
 - [transparent textures](https://www.transparenttextures.com) for... textures
