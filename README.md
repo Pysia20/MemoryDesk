@@ -2,7 +2,7 @@
 
 # Grug Desk
 
-<img src="Github/preview.png" alt="aga gif" width="500">
+<img src="Github/Preview.png" alt="Grug" width="500">
 
 ## I call it a simple website with random Grug related things, rhyms with Grug
 ### Made for HackClub advent following their tutorial
