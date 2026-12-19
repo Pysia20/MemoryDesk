@@ -2,6 +2,9 @@
 const glass = document.querySelector(".magnifying-glass");
 const objects = document.querySelectorAll(".object");
 const stage = document.querySelector(".stage");
+const grug = new Audio("grug.mp3")
+const IamGrug = new Audio("grug-i-am-a-caveman.mp3")
+const rhymesGrug = new Audio("rhymes-with-grug.mp3")
 
 
 // 2. remember where the glass is (x and y)
@@ -44,6 +47,19 @@ document.onkeydown = function (event) {
         if (obj.offsetLeft === x && obj.offsetTop === y) {
             obj.classList.add("big");
             stage.classList.add("open-" + obj.id);
+            switch (obj.id) {
+                case "map":
+                    IamGrug.play();
+                    break;
+                case "list":
+                    rhymesGrug.play();
+                    break;
+                case "song":
+                    break;
+                default:
+                    grug.play();
+                    break;
+            }
         } else {
             obj.classList.remove("big");
         }
